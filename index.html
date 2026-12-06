@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Alta Routes. | Samuele Laorni, 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="registration.js" defer></script>
+</head>
+<body>
+<div class="wrapper">
+  <header><a href="index.html">Alta Routes</a><span>Dolomites route guides</span></header>
+  <main class="registration">
+  <section class="intro">
+    <h1>Get the Dolomites route guide.</h1>
+    <p>Plan your visit to limestone peaks, alpine lakes, and mountain villages.</p>
+    <figure>
+      <img src="dolomites.jpg" width="1366" height="500" alt="Turquoise Lago di Braies beneath the peaks of the Dolomites">
+      <figcaption>Lago di Braies · Photo by <a href="https://unsplash.com/photos/NwJ-bJk4VRE">Finge Holden</a></figcaption>
+    </figure>
+  </section>
+  <section aria-labelledby="registration-title">
+    <h2 id="registration-title">Register for the guide</h2>
+    <p class="hint">Fields marked * are required. Use sample details and a made-up password.</p>
+    <noscript><p>Enable JavaScript to use the registration preview.</p></noscript>
+    <form action="confirm.html" method="post" id="registration" autocomplete="off">
+      <fieldset id="controls" disabled>
+        <legend class="sr-only">Registration details</legend>
+        <div class="fields">
+          <label>First name*<input name="firstName" required placeholder="First Name" title="Your first name is required."></label>
+          <label>Last name*<input name="lastName" required placeholder="Last Name" title="Your last name is required."></label>
+          <label>Email address*<input name="email" type="email" required placeholder="you@example.com" title="Your email is required."></label>
+          <label>Phone number*<input name="phone" type="tel" required placeholder="000-000-0000" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Your phone number is required. Use 000-000-0000."></label>
+          <label>Password*<input name="password1" id="password1" type="password" required autocomplete="new-password" placeholder="Password" pattern="[A-Za-z0-9]{8,10}" maxlength="10" title="Password must consist of 8-10 letters and/or numbers." aria-describedby="password-hint"><small id="password-hint">Use 8–10 letters or numbers.</small></label>
+          <label>Confirm password*<input name="password2" id="password2" type="password" required autocomplete="new-password" placeholder="Confirm Password" maxlength="10" title="Enter the same password again."></label>
+          <label>Birth month*<select name="birthMonth" required>
+            <option value="">Select month</option>
+            <option>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+            <option>July</option>
+            <option>August</option>
+            <option>September</option>
+            <option>October</option>
+            <option>November</option>
+            <option>December</option>
+          </select></label>
+          <label>Birth year*<select name="birthYear" id="birth-year" required><option value="">Select year</option></select></label>
+          <label>ZIP code*<input name="zip" inputmode="numeric" required placeholder="00000" pattern="[0-9]{5}" maxlength="5" title="Enter a five-digit ZIP code."></label>
+        </div>
+        <fieldset class="delivery">
+          <legend>Preferred delivery method*</legend>
+          <label><input type="radio" name="delivery" value="email" required> Email</label>
+          <label><input type="radio" name="delivery" value="mail"> Postal mail</label>
+        </fieldset>
+        <details><summary>Terms and conditions</summary><p>This registration preview accepts sample entries. It creates no account and sends no guide.</p></details>
+        <label class="terms"><input type="checkbox" name="terms" required> I accept the terms and conditions.*</label>
+        <button type="submit">Submit registration</button>
+      </fieldset>
+    </form>
+  </section>
+</main>
+  <footer><p>© 2026, Samuele Laorni. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p></footer>
+</div>
+</body>
+</html>
